@@ -21,7 +21,7 @@ vis_grid     = math.ceil(math.sqrt(max(ids_counts) + 1))
 vis_cell     = vis_size / vis_grid
 vis_max      = max(ids_counts.values())
 
-vis_writer   = imageio.get_writer("vis/day1.mp4", fps=vis_fps, codec="libx264")
+vis_writer = imageio.get_writer("vis/day1.webp", duration=1000 / vis_fps, loop=0)
 vis_count    = np.zeros((vis_grid, vis_grid), dtype=np.float32)
 vis_flash    = np.zeros((vis_grid, vis_grid), dtype=np.float32)
 
