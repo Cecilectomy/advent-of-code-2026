@@ -1,6 +1,6 @@
 import sys
 
-input = sys.stdin.read() if not sys.stdin.isatty() else ''
+input = sys.stdin.read() if not sys.stdin.isatty() else ""
 if not input: exit("No input")
 
 import math
